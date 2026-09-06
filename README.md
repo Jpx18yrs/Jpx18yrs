@@ -1,5 +1,5 @@
 # Bienvenidos A Mi Perfil ¡! 🧟‍♀️       
-🏅 **La Inteligencia Artificial es el Futuro Para La Humanidad** 🏅
+🕷️ **Estudiante de 18 años con fascinación por la IA** 🕷️
 ----------------------------------------------------------------
 - **Vision:** La Creación de experiencias inmersivas.
 - **Inteligencia Artificial:** Modelos enfocados en ayudar al ser humano.   <!-- Mi medio de contacto es IG: jpdstroy2019-->   
