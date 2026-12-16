@@ -3,7 +3,7 @@
 ----------------------------------------------------------------
 - **Vision:** La Creación de experiencias inmersivas.
 - **Inteligencia Artificial:** Modelos enfocados en ayudar al ser humano.   <!-- Mi medio de contacto es IG: jpdstroy2019-->   
-- **Metas:** Desarrollar IAS. 
+- **Metas:** Aplicar IAS en Trabajos Humanos de forma Consciente. 
 ---------------------------------------------------------------- 
 [![My Skills](https://skillicons.dev/icons?i=discord,github,instagram,linux,py,vscode,bots&perline=10)](https://skill-icons-builder.vercel.app/)
 [![My Skills](https://skillicons.dev/icons?i=windows&perline=10)](https://skill-icons-builder.vercel.app/)
